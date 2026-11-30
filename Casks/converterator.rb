@@ -1,6 +1,6 @@
 cask "converterator" do
-  version "1.24.0"
-  sha256 "5d49a27c8de713058dbf0efc378a4f482ce748e151c5b28de331c61c8a019722"
+  version "1.25.0"
+  sha256 "04e9a1b3f22d0a40593a16414c4ea6d44ddc57df67bed9d47b0732c79df6c50d"
 
   url "https://github.com/thepoisonninja/Converterator/releases/download/v#{version}/Converterator.zip"
   name "Converterator"
