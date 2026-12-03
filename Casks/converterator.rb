@@ -1,6 +1,6 @@
 cask "converterator" do
-  version "1.30.0"
-  sha256 "bb7e6da4ffa17e227b0aa1a3dcf0a05f6dcd46729135386a123c8053999456b7"
+  version "1.31.0"
+  sha256 "aa5dbbaa6e1b350d32cd814c4589d9eb271678e321969c40af749a068956a93b"
 
   url "https://github.com/thepoisonninja/Converterator/releases/download/v#{version}/Converterator.zip"
   name "Converterator"
@@ -16,6 +16,7 @@ cask "converterator" do
   depends_on macos: :sonoma
 
   app "Converterator.app"
+  binary "#{appdir}/Converterator.app/Contents/MacOS/converterator-cli", target: "converterator"
 
   zap trash: [
     "~/Library/Application Support/Converterator",
